@@ -10,6 +10,7 @@
     "db:seed": "node server/seed.js",
     "publish": "node server/publish-cli.js",
     "build": "node scripts/build-static.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format:css": "prettier --write \"assets/**/*.css\" \"admin/css/**/*.css\""
