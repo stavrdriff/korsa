@@ -12,7 +12,7 @@ const attr = (html, re) => html.match(re)?.[1] || '';
 
 // Готові картинки для прев'ю (JPG 1200×630). Решта сторінок — img/og/<сторінка>.jpg (server/og-image.js),
 // а якщо її ще немає — перше фото сторінки
-export const OG_IMAGES = { 'index.html': 'img/og-home.jpg', 'vidhuky.html': 'img/og-home.jpg', 'contacts.html': 'img/og-home.jpg' };
+export const OG_IMAGES = { 'index.html': 'img/og-home.jpg', 'vidhuky.html': 'img/og-home.jpg', 'contacts.html': 'img/og-home.jpg', 'pro-kompaniyu.html': 'img/og-home.jpg' };
 
 /** Картинка прев'ю 1200×630 для сторінки, якщо вона є */
 export function ogImageFor(name) {
